@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI UX Pattern Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900 font-body antialiased">
+  <div class="min-h-screen max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+    <!-- Shell: header + intro -->
+    <header class="mb-10 sm:mb-12">
+      <h1 class="font-heading text-3xl sm:text-4xl font-semibold text-gray-900 tracking-tight">AI UX Pattern Library</h1>
+      <p class="mt-3 text-gray-600 text-base sm:text-lg max-w-2xl">
+        A collection of interface patterns for AI-powered experiences.
+      </p>
+    </header>
+
+    <div class="flex flex-col lg:flex-row lg:gap-12">
+      <!-- Pattern list / nav -->
+      <nav class="lg:w-56 flex-shrink-0 mb-8 lg:mb-0" aria-label="Pattern list">
+        <h2 class="font-heading text-sm font-semibold text-gray-500 uppercase tracking-wider mb-3">Patterns</h2>
+        <ul class="space-y-1 border-l-2 border-gray-200 pl-4">
+          <li>
+            <a href="#conversational-ui" class="text-gray-900 font-medium hover:text-gray-700 focus:outline-none focus:underline">Conversational UI</a>
+          </li>
+          <li>
+            <span class="text-gray-400">AI Copilot Sidebar (Coming soon)</span>
+          </li>
+          <li>
+            <span class="text-gray-400">Prompt Builder (Coming soon)</span>
+          </li>
+          <li>
+            <span class="text-gray-400">Agent Activity Feed (Coming soon)</span>
+          </li>
+          <li>
+            <span class="text-gray-400">AI Workflow Buildder (Coming soon)</span>
+          </li>
+          <li>
+            <span class="text-gray-400">Output Review & Editing (Coming soon)</span>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Main content: pattern sections -->
+      <main class="flex-1 min-w-0">
+        <!-- Conversational UI pattern -->
+        <section id="conversational-ui" class="scroll-mt-8">
+          <h2 class="font-heading text-2xl font-semibold text-gray-900 mb-2">Conversational UI</h2>
+          <p class="text-gray-600 mb-6 max-w-2xl">
+            A chat-based layout where the user and the system take turns. Messages appear in a thread: the user types or speaks, and the AI responds in place. This pattern fits assistants, support bots, and any flow that feels like a dialogue rather than a form.
+          </p>
+
+          <!-- Chat demo -->
+          <div class="border border-gray-200 rounded-lg bg-white shadow-sm overflow-hidden">
+            <div id="chat-thread" class="h-64 overflow-y-auto p-4 space-y-2" role="log" aria-live="polite">
+              <div class="flex justify-start">
+                <div class="max-w-[85%] sm:max-w-md rounded-lg rounded-tl-none bg-gray-100 px-4 py-2 text-gray-800 text-sm">
+                  <span class="font-medium text-gray-500 text-xs">Assistant</span>
+                  <p class="mt-1">Hi. I'm your AI Assistant. You can type a message below and I’ll reply. This is a demo with simulated responses.</p>
+                </div>
+              </div>
+              <div id="suggested-starters" class="flex flex-wrap gap-2">
+                <button type="button" class="suggested-chip rounded-full border border-gray-300 bg-white px-3 py-1.5 text-sm text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-1" data-prompt="What can you do?">What can you do?</button>
+                <button type="button" class="suggested-chip rounded-full border border-gray-300 bg-white px-3 py-1.5 text-sm text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-1" data-prompt="Show me rich text">Show me rich text</button>
+              </div>
+            </div>
+            <form id="chat-form" class="flex gap-2 p-3 border-t border-gray-200">
+              <label for="chat-input" class="sr-only">Your message</label>
+              <input
+                type="text"
+                id="chat-input"
+                placeholder="Type a message…"
+                autocomplete="off"
+                class="flex-1 min-w-0 rounded-md border border-gray-300 px-3 py-2 text-gray-900 placeholder-gray-400 focus:border-gray-500 focus:outline-none focus:ring-1 focus:ring-gray-500 text-sm"
+              />
+              <button
+                type="submit"
+                class="rounded-md bg-gray-800 px-4 py-2 text-sm font-medium text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2"
+              >
+                Send
+              </button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
