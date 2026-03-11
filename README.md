@@ -2,6 +2,8 @@
 
 An exploratory collection of UI/UX patterns for AI-powered products — surfacing how humans interact with intelligent systems in a space where best practices are still taking shape.
 
+**[View live site](https://designbright.github.io/AI-UX-Pattern-Library-2026/)**
+
 ## About
 
 AI interfaces are still being figured out. This library exists to document, test, and question emerging patterns as they surface — not to prescribe, but to explore.
